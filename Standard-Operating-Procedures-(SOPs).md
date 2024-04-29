@@ -6,7 +6,7 @@ The goal is to
   - regularly it is not clear when to use which style of formatting or naming. In those cases it can be up to the modders discretion
 
 **Guidelines** are rules that are mostly set in stone for the time being because the vast majority of members decided for that.
-**Recommendations** are rules that often correct to do but not always. They tap into a grey area where either way could be right. When in doubt, follow recommendations (unless there was a guideline for that)
+**Recommendations** are rules that are sometimes correct to do but not always. They tap into a grey area where either way could be right.
 
 # Code
 
