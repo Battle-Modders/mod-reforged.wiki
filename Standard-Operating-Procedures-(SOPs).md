@@ -2,8 +2,11 @@ This is a collection of standards that we in reforged fleshed out internally ove
 The goal is to 
 - have a consistent readable code base
   - as we are open source and as reforged is meant to be very moddable and compatible it's required that modders can navigate and understand the code
-- while still acknoledge grey areas
+- while still acknowledge grey areas
   - regularly it is not clear when to use which style of formatting or naming. In those cases it can be up to the modders discretion
+
+**Guidelines** are rules that are mostly set in stone for the time being because the vast majority of members decided for that.
+**Recommendations** are rules that often correct to do but not always. They tap into a grey area where either way could be right. When in doubt, follow recommendations (unless there was a guideline for that)
 
 # Code
 
@@ -17,13 +20,13 @@ The goal is to
 - The last element of arrays where each element has its own line should always end with a comma
   - this will improve the commit history when adding, removing, or sorting elements in an array
   - and reduce compile errors from otherwise missing commas after sorting arrays
+- A comparison/operation between exactly two variables or functions that is returned should not have brackets
+  - Example: `return this.skill.isUsable() && !this.getContainer().hasSkill("effects.rf_bearded_blade");`
 
 ### Recommendation
 - Additional optional brackets can improve the readability of long conditions or operations
 - A very long `if` can often be made more readable by splitting its condition into different lines`
 - A long `if` can sometimes be made more readable by splitting its condition into separate `if` guards
-- A comparison/operation between exactly two variables or functions that is returned should not have brackets
-  - Example: `return this.skill.isUsable() && !this.getContainer().hasSkill("effects.rf_bearded_blade");`
 
 ## Naming Conventions
 
