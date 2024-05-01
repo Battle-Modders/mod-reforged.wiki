@@ -79,12 +79,11 @@ The order of functions declared in `.nut` scripts should have the `m` table at t
 ## Pull Requests
 
 ### Guidelines
-- Pull Requests are to be merged via Rebase and Merge if you want to keep all commits from the branch. In this case the branch must have cleaned up and meaningful commits.
-- If you don't want all commits from the branch then you can use Squash and Merge to merge it into a single commit.
+- Pull Requests are to be merged via Rebase and Merge if you want to keep all commits from the branch or if the branch has only a single commit. In this case the branch must have cleaned up and meaningful commits i.e. squash bloat commits into one commit (e.g. a commit that adds a feature, and a latter commit that fixes one line of code in the same feature should be squashed as a single feature commit before merging).
+- Pull Requests can be merged via Squash and Merge if you don't want all the commits from the branch and instead want to merge it all into a single commit.
 - Do NOT resolve conflicts via GitHub
   - If the PR shows a conflict, then go to Sublime Merge (or your git software) and rebase the branch manually onto the target branch, resolve the conflicts, then force push the branch. Then go to the PR and merge.
 - Once a branch has been successfully merged, delete that branch.
-- Clean up the commits on your branch before merging into the target branch. Squash bloat commits into one commit (e.g. a commit that adds a feature, and a latter commit that fixes one line of code in the same feature should be squashed as a single feature commit before merging).
 
 ## Commits Messages
 
