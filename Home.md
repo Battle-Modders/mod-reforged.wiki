@@ -18,11 +18,13 @@ We have a grand vision and are lucky to have a team that is both dedicated and q
 ## The Team:
 Our team consists of renowned members of the BB modding community. In alphabetical order, along with some prominent projects they have worked on:
 - **Darxo:** Unrecognized UI, Legends
-- **Enduriel:** Modding Standards & Utilities (MSU), End’s Inventory Management Overhaul (EIMO), Swifter, Legends
-- **Freykin:** Legends
+- **Enduriel:** Modern Hooks, Modding Standards & Utilities (MSU), End’s Inventory Management Overhaul (EIMO), Swifter, Legends
+- **Houman:** Artist
 - **LordMidas:** MSU, Perk Trees Rework (PTR), Better Fencing, Legends
 - **TaroEld:** MSU, Stronghold, Davkul Rising, Legends
 - **Uberbagel:** PTR, Legends.
+
+Other prominent community members who are contributing to the project:
 - **Von Krolock:** Professional artist who has created many art assets for the official Battle Brothers game and Legends.
 
 ## Pillars:
