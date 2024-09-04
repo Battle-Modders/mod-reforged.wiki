@@ -1,6 +1,6 @@
 # Reach
-**Dev Diary #1 - 08-Mar-2023**\
 _LordMidas_
+**08-Mar-2023**\
 
 ## Concept
 In real life melee combat, longer weapons generally grant the user an advantage against opponents with shorter weapons. This is known as “reach advantage” and is a very significant factor in melee combat. This is because, if your intent is to hit your opponent, you must get the opponent within range of your weapon - and if the opponent has a longer reach than you, they can hit you first. This makes it easier for that opponent to hit you, while making it harder for you to hit them. 
