@@ -1,6 +1,6 @@
 # Reach and Shields Rebalance (Reforged 0.4.2)
-**Dev Diary #2 - 13-Dec-2023**\
 _LordMidas_
+13-Dec-2023**\
 
 ## Introduction
 Based on a lot of feedback over the past several months with regards to the new Reach mechanic, and overall balance of shields and 1h weapons vs 2h weapons, we have identified the following 3 core issues:
