@@ -60,7 +60,7 @@ We believe this is one of those areas where the vanilla game's design is poor. H
 
 The above changes are a significant improvement on one of the most unused skills in the game and now makes it interact actively with other mechanics.
 
-#### New mechanics
+#### New Mechanics
 - Shield Expert: No longer reduces damage to shields. Instead reduces the maximum drop in shield-provided defenses from 50% to 25% at maximum fatigue.
 - Axe Mastery: No longer increases damage to shields. Adds the Hook Shield skill to equipped axes.
 	- New skill: Hook Shield: 3 AP, 15 Fatigue. Uses Melee Skill but ignores shield defense. If successful, applies the Hooked Shield effect on the target, which reduces the target's shield defenses by 75% until the start of their turn or until they use a skill. Removes Riposte and disables Rebuke while it is applied. Cannot be used against targets who are under the effects of Shieldwall.
@@ -84,7 +84,7 @@ This change makes a shield user with Duelist able to ignore most Reach Disadvant
 
 This makes Rebuke a significant DPS option for shield users. So coupled with high defenses, a shield user can continue to dish out damage even during the off-turn.
 
-## Other changes
+## Other Changes
 - Throwing Spear: No longer does damage to shields.
 
 We don't have a good solution for Throwing Spear in the current new rebalance. We will try to find a niche for it eventually, but for now we have removed its ability to take out shields - as we want shields to be reliable, while having more interactive ways to counter them.
