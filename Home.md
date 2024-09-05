@@ -3,7 +3,7 @@
 _<h4 align="center">“Born from the fiery womb of the furnace.”</h4>_
 
 ## Vision:
-We have a grand vision and are lucky to have a team that is both dedicated and qualified to make it a reality. Here are a few teasers about planned features of Reforged:
+We have a grand vision and are lucky to have a team that is both dedicated and qualified to make it a reality. Planned features of Reforged include:
 
 - A highly robust and flexible dynamic perks system.
 - Over 100 meticulously designed new perks.
@@ -13,19 +13,20 @@ We have a grand vision and are lucky to have a team that is both dedicated and q
 - A livelier world with new entities and interactions on the world map.
 - New mechanics related to combat.
 - New enemies, items and contracts.
+- Nested Tooltips.
 - Many QoL improvements.
 
 ## The Team:
 Our team consists of renowned members of the BB modding community. In alphabetical order, along with some prominent projects they have worked on:
-- **Darxo:** Unrecognized UI, Legends
-- **Enduriel:** Modern Hooks, Modding Standards & Utilities (MSU), End’s Inventory Management Overhaul (EIMO), Swifter, Legends
+- **Darxo:** Unrecognized UI, Player Hideout
+- **Enduriel:** Modding Standards & Utilities (MSU), Modern Hooks, End’s Inventory Management Overhaul (EIMO), Swifter, Legends
 - **Houman:** Artist
 - **LordMidas:** MSU, Perk Trees Rework (PTR), Better Fencing, Legends
-- **TaroEld:** MSU, Stronghold, Davkul Rising, Legends
-- **Uberbagel:** PTR, Legends.
+- **TaroEld:** MSU, Stronghold, Davkul Rising, Dev Console, Combat Simulator
+- **Uberbagel:** PTR, Legends
 
-Other prominent community members who are contributing to the project:
-- **Von Krolock:** Professional artist who has created many art assets for the official Battle Brothers game and Legends.
+Reforged also includes art contributed by many members of the Battle Brothers modding community, including:
+Von Krolock, Enclave, Felix DELANGE (IKON), Gilded Wraith, Shkimart and Crow.
 
 ## Pillars:
 Considering the scale of the project, we have established guidelines to direct our focus throughout development. The following are our pillars:
@@ -35,16 +36,19 @@ Considering the scale of the project, we have established guidelines to direct o
 - Simplicity - Effort should be made to avoid unnecessary complexity in features.
 - Immersion – Features should be believable within the theme of the vanilla game.
 - Value – Features should not be added for the sake of adding more content. Each feature should add value to the game and not overshadow other features.
-- Cohesion – Features of the mod should nicely fit together and with vanilla systems to provide a cohesive experience.
+- Cohesion – Features of the mod should nicely fit together with vanilla systems to provide a cohesive experience.
 - Scale – Stick to the vanilla game’s vision of the player being a mercenary band in a harsh world. The world has a greater impact on the player than vice versa.
 - Balance – The game should be just hard enough that it feels challenging at all stages of the gameplay, and just easy enough that a player can win with skill. Life should not be easy, but skill should be rewarded.
 
 While most of these sound rather open-ended, these pillars help us critically analyze every feature proposal for the mod and stick to a coherent, productive design.
 
 ### Tech:
-On the back-end (code) side of things, we intend to write Reforged in a modular, highly compatible way. As Reforged makes many leaps and pushes the boundaries of Battle Brothers moddability, we intend to introduce new tools and frameworks which will help not only us but also other modders. Our tech pillars are:
+On the back-end (code) side of things, we have written Reforged in a modular, highly compatible way. As Reforged makes many leaps and pushes the boundaries of Battle Brothers moddability, we have created and will be publically releasing new tools and frameworks which help not only us but also other modders. Our tech pillars are:
 
 - Frameworks – Implement back-end frameworks for large features. These frameworks should work in a modular and stand-alone fashion.
 - Compatibility – Effort should be made to write code in a way that ensures maximum compatibility with other mods or sub-mods.
 - Documentation – We should provide documentation to use the mod’s frameworks and code back-end for both our own developers and sub-modders.
+
+### Art, Writing, Sound:
+- New art, writing and sounds must follow the style and aesthetics of the vanilla game.
 ***
