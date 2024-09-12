@@ -27,8 +27,9 @@ These mods are not required to play Reforged but are recommended for their own u
 - [End's Inventory Management Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
 
 ## Popular Compatible Mods
+We recommend your first Reforged experience be without mods that add additional features or affect balance.
 - [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
-- [Davkul Rising](https://www.nexusmods.com/battlebrothers/mods/395)
+- [Davkul Rising](https://www.nexusmods.com/battlebrothers/mods/395) - Currently crashing, I would wait on this one.
 - [End's Buyback](https://www.nexusmods.com/battlebrothers/mods/357)
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624)
 - [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557)
