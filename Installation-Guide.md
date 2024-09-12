@@ -15,7 +15,21 @@ Download and place the latest version of all the required mods .zip files in you
 - [Stack Based Skills](https://github.com/Battle-Modders/stack-based-skills/releases)
 - [Unified Perk Descriptions](https://github.com/Battle-Modders/Unified-Perk-Descriptions/releases)
 
-## Other mods
+## Recommended Mods
 These mods are not required to play Reforged but are recommended for their own useful features:
+- [Modhooks](https://www.nexusmods.com/battlebrothers/mods/42) - While Modern Hooks covers all of the features of Modhooks and more, many mods are not yet updated to use it. We recommend downloading Modhooks for redundancy.
+- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
+- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
+- [Plan Your Perks](https://www.nexusmods.com/battlebrothers/mods/452)
+- [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729)
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
-- [End's Inventory Mangement Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
+- [End's Inventory Management Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
+
+## Popular Compatible Mods
+- [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
+- [Davkul Rising](https://www.nexusmods.com/battlebrothers/mods/395)
+- [End's Buyback](https://www.nexusmods.com/battlebrothers/mods/357)
+- [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
+- [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624)
+- [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557)
+- [Settlement Situations MSU](https://www.nexusmods.com/battlebrothers/mods/551)
