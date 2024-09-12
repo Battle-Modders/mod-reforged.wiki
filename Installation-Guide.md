@@ -17,10 +17,11 @@ Download and place the latest version of all the required mods .zip files in you
 
 ## Recommended Mods
 These mods are not required to play Reforged but are recommended for their own useful features:
-- [Modhooks](https://www.nexusmods.com/battlebrothers/mods/42) - While Modern Hooks covers all of the features of Modhooks and more, many mods are not yet updated to use it. We recommend downloading Modhooks for redundancy.
-- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
-- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
+- [Modhooks](https://www.nexusmods.com/battlebrothers/mods/42) - Some mods may still require the old mod_hooks instead of the new Modern Hooks. So we recommend that you download this just in case.
 - [Plan Your Perks](https://www.nexusmods.com/battlebrothers/mods/452)
+- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
+- [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
+- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
 - [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729)
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
 - [End's Inventory Management Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
@@ -29,7 +30,6 @@ These mods are not required to play Reforged but are recommended for their own u
 - [Stronghold](https://www.nexusmods.com/battlebrothers/mods/324)
 - [Davkul Rising](https://www.nexusmods.com/battlebrothers/mods/395)
 - [End's Buyback](https://www.nexusmods.com/battlebrothers/mods/357)
-- [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624)
 - [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557)
 - [Settlement Situations MSU](https://www.nexusmods.com/battlebrothers/mods/551)
