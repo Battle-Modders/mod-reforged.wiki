@@ -17,13 +17,13 @@ We have a grand vision and are lucky to have a team that is both dedicated and q
 - Many QoL improvements.
 
 ## The Team:
-Our team consists of renowned members of the BB modding community. In alphabetical order, along with some prominent projects they have worked on:
-- **Darxo:** Unrecognized UI, Player Hideout
-- **Enduriel:** Modding Standards & Utilities (MSU), Modern Hooks, End’s Inventory Management Overhaul (EIMO), Swifter, Legends
-- **Houman:** Artist
-- **LordMidas:** MSU, Perk Trees Rework (PTR), Better Fencing, Legends
-- **TaroEld:** MSU, Stronghold, Davkul Rising, Dev Console, Combat Simulator
+Our team is called Battle Modders and consists of renowned members of the BB modding community, listed below along with some prominent projects they have worked on:
+- **LordMidas:** Modding Standards & Utilities (MSU), Perk Trees Rework (PTR), Better Fencing, Legends
 - **Uberbagel:** PTR, Legends
+- **Darxo:** Unrecognized UI, Player Hideout
+- **TaroEld:** MSU, Stronghold, Davkul Rising, Dev Console, Combat Simulator
+- **Enduriel:** MSU, Modern Hooks, End’s Inventory Management Overhaul (EIMO), Swifter, Legends
+- **Houman:** Artist
 
 Reforged also includes art contributed by many members of the Battle Brothers modding community, including:
 Von Krolock, Enclave, Felix DELANGE (IKON), Gilded Wraith, Shkimart, Crow and NgGH707.
