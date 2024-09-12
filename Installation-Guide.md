@@ -14,10 +14,10 @@ Download and place the latest version of all the required mods .zip files in you
 - [Item Tables Framework](https://github.com/Battle-Modders/Item-Tables-Framework/releases)
 - [Stack Based Skills](https://github.com/Battle-Modders/stack-based-skills/releases)
 - [Unified Perk Descriptions](https://github.com/Battle-Modders/Unified-Perk-Descriptions/releases)
+- [mod_hooks](https://www.nexusmods.com/battlebrothers/mods/42) - This isn't required by Reforged or its dependencies but if you use any other mods they may still require it. So we highly recommend that you download this just in case.
 
 ## Recommended Mods
 These mods are not required to play Reforged but are recommended for their own useful features:
-- [Modhooks](https://www.nexusmods.com/battlebrothers/mods/42) - Some mods may still require the old mod_hooks instead of the new Modern Hooks. So we recommend that you download this just in case.
 - [Plan Your Perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
 - [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
