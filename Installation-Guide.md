@@ -21,8 +21,9 @@ These mods are not required to play Reforged but are recommended for their own u
 - [Plan Your Perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
 - [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
-- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
+- [Streamlined UI](https://www.nexusmods.com/battlebrothers/mods/730?tab=description)
 - [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729)
+- [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
 - [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
 - [End's Inventory Management Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
 
@@ -34,3 +35,6 @@ We recommend your first Reforged experience be without mods that add additional 
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624)
 - [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557)
 - [Settlement Situations MSU](https://www.nexusmods.com/battlebrothers/mods/551)
+
+## Other Mods
+- [Fantasy Brothers](https://www.nexusmods.com/battlebrothers/mods/473) - Appears compatible, but is not currently balanced to work with Reforged.
