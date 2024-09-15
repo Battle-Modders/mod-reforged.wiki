@@ -1,2 +1,2 @@
-- Join us on the Reforged [Discord]() where you can interact with the developers, give feedback about the mod, and meet other players!
+- Join us on the Reforged [Discord](https://discord.gg/uV3KzFFuMr) where you can interact with the developers, give feedback about the mod, and meet other players!
 - Documentation on all Reforged features can be found [here](https://docs.google.com/spreadsheets/d/1wEC4dwwHwStwMFcYDN5xDkaCJiOBZf43kf-_gGHMZOY/edit?usp=sharing).
