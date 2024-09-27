@@ -1,2 +1,3 @@
 - [[Installation Guide]]
 - [[Dev Diaries]]
+- [[Mod Compatibility and Recommendations]]
