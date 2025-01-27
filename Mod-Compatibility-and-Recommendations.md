@@ -5,7 +5,7 @@ These mods are not required to play Reforged but are recommended for their quali
 - [Plan Your Perks](https://www.nexusmods.com/battlebrothers/mods/452)
 - [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 - [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729)
-- [Streamlined UI](https://www.nexusmods.com/battlebrothers/mods/730?tab=description)
+- [Streamlined UI](https://www.nexusmods.com/battlebrothers/mods/730)
 - [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
 - [Settlement Situations MSU](https://www.nexusmods.com/battlebrothers/mods/551)
 - [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
@@ -20,7 +20,7 @@ Compatible mods that are recommended if you're interested in their content or fe
 - [Davkul Rising](https://www.nexusmods.com/battlebrothers/mods/395) - Currently crashing, I would wait on this one.
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624)
 - [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557)
-- [Bro Editor](https://www.nexusmods.com/battlebrothers/mods/294?tab=description) - Only semi-compatible with Reforged. Use the vanilla version. Most features don't work but Oblivion Potion does.
+- [Bro Editor](https://www.nexusmods.com/battlebrothers/mods/294) - Only semi-compatible with Reforged. Use the vanilla version. Most features don't work but Oblivion Potion does.
 
 ## Recommended Origin Mods
 - [Of Flesh and Faith+](https://github.com/jcsato/of_flesh_and_faith_plus) - Adds 3 new origins with unique mechanics. Reworks Oathtaker origin.
