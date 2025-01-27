@@ -7,7 +7,7 @@ Download and place the latest version of all the required mods .zip files in you
 - [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
 - [Modding Standards & Utilities (MSU)](https://www.nexusmods.com/battlebrothers/mods/479)
 - [Modular Vanilla](https://www.nexusmods.com/battlebrothers/mods/768)
-- [Nested Tooltips Framework](https://github.com/MSUTeam/nested-tooltips/releases/tag/0.1.8)
+- [Nested Tooltips Framework](https://github.com/MSUTeam/nested-tooltips/releases) - Get the .zip file attached to the latest release.
 - [Dynamic Perks Framework](https://www.nexusmods.com/battlebrothers/mods/758)
 - [Dynamic Spawns Framework](https://www.nexusmods.com/battlebrothers/mods/759)
 - [Item Tables Framework](https://www.nexusmods.com/battlebrothers/mods/760)
