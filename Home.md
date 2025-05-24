@@ -26,7 +26,7 @@ Our team is called Battle Modders and consists of renowned members of the BB mod
 - **Houman:** Artist
 
 Reforged also includes art contributed by many members of the Battle Brothers modding community, including:
-Von Krolock, Enclave, Felix DELANGE (IKON), Gilded Wraith, Shkimart, Crow and NgGH707.
+Von Krolock, Enclave, Felix DELANGE (IKON), Gilded Wraith, Shkimart, Crow, Conflagaration and NgGH707.
 
 ## Pillars:
 Considering the scale of the project, we have established guidelines to direct our focus throughout development. The following are our pillars:
