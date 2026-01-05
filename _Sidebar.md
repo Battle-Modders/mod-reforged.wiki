@@ -1,3 +1,4 @@
 - [[Installation Guide]]
 - [[Dev Diaries]]
 - [[Mod Compatibility and Recommendations]]
+- [Reference Manual](https://docs.google.com/spreadsheets/d/1wEC4dwwHwStwMFcYDN5xDkaCJiOBZf43kf-_gGHMZOY/edit?gid=302693634#gid=302693634)
