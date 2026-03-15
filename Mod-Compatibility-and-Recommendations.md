@@ -20,8 +20,6 @@ Compatible mods that are recommended if you're interested in their content or fe
 - [Player Hideout](https://www.nexusmods.com/battlebrothers/mods/624) - Build a player hideout to stockpile items.
 - [Prepare For Battle](https://www.nexusmods.com/battlebrothers/mods/557) - Allows adjusting equipment before battles (even ambushes).
 - [Bro Editor](https://www.nexusmods.com/battlebrothers/mods/294) - Modify Brothers attributes, perks, traits etc... Compatible with Reforged. You need the Legends version of Breditor + the compatibility patch from [Reforged Nexus](https://www.nexusmods.com/battlebrothers/mods/765) page.
-- [KdC Banner Collection](https://www.nexusmods.com/battlebrothers/mods/920) - New Banners complete with shield graphics.
-- [More Weapon Skins](https://www.nexusmods.com/battlebrothers/mods/726) - Introduces variants of every weapon. Includes new named weapon skins.
 
 ## Recommended Origin Mods
 - [Of Flesh and Faith+](https://github.com/jcsato/of_flesh_and_faith_plus) - Adds 3 new origins with unique mechanics. Reworks Oathtaker origin.
@@ -29,6 +27,11 @@ Compatible mods that are recommended if you're interested in their content or fe
 - [Men at Arms](https://github.com/jcsato/sato_men_at_arms_mod) - An origin focused on creating elite brothers.
 - [Established Company](https://github.com/jcsato/sato_established_company_mod) - A randomized start origin.
 - [Witchhunter](https://github.com/jcsato/witchhunter_community_origin) - Play as Richter from the Battle Brothers novel Witchunter.
+
+## Recommended Cosmetic Mods
+- [KdC Banner Collection](https://www.nexusmods.com/battlebrothers/mods/920) - New banners complete with shield graphics.
+- [Legends Banner Collection](https://www.nexusmods.com/battlebrothers/mods/977) - New banners from the Legends mod complete with shield graphics.
+- [More Weapon Skins](https://www.nexusmods.com/battlebrothers/mods/726) - Introduces variants of every weapon. Includes new named weapon skins.
 
 ## Other Mods
 - [Fantasy Brothers](https://www.nexusmods.com/battlebrothers/mods/473) - Adds more fantasy elements to the game. Appears compatible, but is not currently balanced to work with Reforged.
