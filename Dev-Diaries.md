@@ -2,6 +2,7 @@ Welcome to Dev Diaries for Battle Brothers: Reforged.
 
 | # | Title | Date |
 | -- | -- | -- |
+| 13 | [New Faction — Barrowkin](devdiary-13-new-faction-—-barrowkin) | 29-Mar-2026 |
 | 12 | [Future Plans](devdiary-12-future-plans) | 11-Sep-2024 |
 | 11 | [Frameworks](devdiary-11-frameworks) | 11-Sep-2024 |
 | 10 | [Other Changes](devdiary-10-other-changes) | 10-Sep-2024 |
