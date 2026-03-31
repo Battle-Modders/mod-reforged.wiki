@@ -2,6 +2,7 @@ Welcome to Dev Diaries for Battle Brothers: Reforged.
 
 | # | Title | Date |
 | -- | -- | -- |
+| 15 | [Other Changes and Next Steps](devdiary-15-other-changes-and-next-steps) | 31-Mar-2026 |
 | 14 | [Faction Expansion: Undead](devdiary-14-undead-faction-expansion) | 30-Mar-2026 |
 | 13 | [New Faction — Barrowkin](devdiary-13-new-faction-—-barrowkin) | 29-Mar-2026 |
 | 12 | [Future Plans](devdiary-12-future-plans) | 11-Sep-2024 |
