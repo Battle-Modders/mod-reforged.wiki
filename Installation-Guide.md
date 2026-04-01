@@ -3,7 +3,7 @@ Reforged requires several other mods as its dependencies. This includes many fra
 Download and place the latest version of all the required mods .zip files in your BB data folder. DO NOT unzip any files.
 
 ## Required Mods
-- [Reforged](https://www.nexusmods.com/battlebrothers/mods/765)
+- [Reforged](https://www.nexusmods.com/battlebrothers/mods/765) - Download both the `core` and `assets` files.
 - [Modern Hooks](https://www.nexusmods.com/battlebrothers/mods/685)
 - [Modding Standards & Utilities (MSU)](https://www.nexusmods.com/battlebrothers/mods/479)
 - [Modular Vanilla](https://www.nexusmods.com/battlebrothers/mods/768)
