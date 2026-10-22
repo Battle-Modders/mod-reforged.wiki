@@ -21,10 +21,9 @@ These mods are not required to play Reforged but are recommended for their quali
 - [More Save Slots](https://www.nexusmods.com/battlebrothers/mods/389)
 - [MSU Launcher](https://www.nexusmods.com/battlebrothers/mods/729)
 - [Streamlined UI](https://www.nexusmods.com/battlebrothers/mods/730?tab=description)
-- [Configurable Pause](https://www.nexusmods.com/battlebrothers/mods/731)
 - [Settlement Situations MSU](https://www.nexusmods.com/battlebrothers/mods/551)
 - [Extra Keybinds](https://www.nexusmods.com/battlebrothers/mods/550)
-- [Swifter](https://www.nexusmods.com/battlebrothers/mods/542)
+- [Time Stone](https://www.nexusmods.com/battlebrothers/mods/1082) - Modern replacement for Faster/Quicker/Swifter/Configurable Pause.
 - [End's Buyback](https://www.nexusmods.com/battlebrothers/mods/357)
 - [End's Inventory Management Overhaul (EIMO)](https://www.nexusmods.com/battlebrothers/mods/239)
 
