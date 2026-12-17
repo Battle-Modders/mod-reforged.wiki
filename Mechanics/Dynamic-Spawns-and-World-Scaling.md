@@ -37,6 +37,11 @@ Reforged introduces two new camp-building faction actions and four new world loc
 - **Scaling:** Starts with `1` Bandit Fort on Day 1, gaining `+1` fort every `50` days up to a maximum of `6` (competing within the 9-camp overall bandit cap). Spawns 10–25 tiles from settlements in temperate/non-mountain, non-snow terrain.
 - **Garrison & Loot:** `300` resources (`BanditDefenders` with palisade fortifications). Drops `250–600` crowns, supplies, paint (50% chance), and 2–3 treasures/high-tier armor attachments (such as *Metal Plating*, *Joint Cover*, *Heraldic Plates*, or *Metal Pauldrons*).
 
+<p align="center">
+  [[/assets/dev-diary-15/bandit-t3-location.png]]<br>
+  <em>Bandit Fort world map location</em>
+</p>
+
 ### Barrowkin (Draugr) Locations
 The new **Barrowkin** faction spawns `5` camps in the far north (`Y ≥ 0.8`) at campaign start, plus `+3` additional camps during the **Undead Scourge** crisis (once crisis strength reaches `20+`). At least one **Fane** is always maintained on the map. All Barrowkin camps use the custom Barrows tactical map with walls, force line battles, hide their defenders on the world map, and trigger a custom entry event.
 
@@ -45,6 +50,11 @@ The new **Barrowkin** faction spawns `5` camps in the far north (`Y ≥ 0.8`) at
 | **Barrowkin Barrows** | 250 | 7–20 tiles from settlements (non-mountains) | 500–1,000 crowns, 2–4 treasures | No |
 | **Barrowkin Crypt** | 400 | 10–20 tiles from settlements (any terrain) | 1,500–3,000 crowns, 3–5 treasures | **Yes (≥ 1)** |
 | **Barrowkin Fane** | 600 | 10–30 tiles from settlements (**Mountains only**) | 3,000–6,000 crowns, 5–7 treasures | **Yes (≥ 1)** |
+
+<p align="center">
+  [[/assets/dev-diary-13-draugr-faction/draugr-locations-showcase.png]]<br>
+  <em>Barrowkin Barrows, Crypt, and Fane locations on the world map</em>
+</p>
 
 ---
 

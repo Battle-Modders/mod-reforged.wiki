@@ -2,6 +2,11 @@
 
 Reforged exposes its configuration through the **MSU Mod Settings** menu (`Mod Options → Reforged`), organized into three pages (**General**, **Tooltips**, and **Debug & Dev**) plus dedicated tactical and global **Keybinds**.
 
+<p align="center">
+  [[/assets/dev-diary-15/mod-options-tactical-tooltips.jpg]]<br>
+  <em>Reforged Mod Settings menu (Tooltips page)</em>
+</p>
+
 ---
 
 ## Mod Settings

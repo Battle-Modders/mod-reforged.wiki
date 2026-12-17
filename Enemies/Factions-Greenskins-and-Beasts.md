@@ -11,6 +11,11 @@ Reforged integrates **Orcs**, **Goblins**, **Beasts**, and **Legendary Monsters*
 - **Base Reach:** `3` for Orc Young, Berserkers, and Warriors; `4` for Orc Warlords.
 - **Resurrectable Corpses:** All Orcs now leave resurrectable corpses (unless killed via Decapitation or Smashed) that Necromancers can raise as **Wiederganger Orcs** (see [[Factions Undead and Barrowkin]]).
 - **New Weapon — Skull Crusher:** Heavy 2H Orc Mace (`85–115` dmg, `1.35×` armor dmg, `50%` direct); `20%` spawn chance on Orc Berserkers and `25%` on 2H Orc Warlords.
+
+<p align="center">
+  [[/assets/dev-diary-14-zombie-faction-expansion/orc_2h_mace_on_berserker.png]]<br>
+  <em>Orc Berserker wielding the Skull Crusher</em>
+</p>
 - **Unit Changes:**
   - **Orc Young:** Gains *Menacing* and 3 weapon perks (Goblin Falchion removed from pool).
   - **Orc Berserker:** Gains *Menacing*, *Vigorous Assault*, *Survival Instinct*, and 4 weapon perks.
@@ -54,6 +59,11 @@ Reforged integrates **Orcs**, **Goblins**, **Beasts**, and **Legendary Monsters*
 | **Alp / Hexe / Kraken** | Alps & Hexen (`+10` RDef) unaffected by Reach; Kraken Tentacles (Reach `7`) gain *Crippling Strikes*. |
 | **Ijirok (Trickster God)** | Reach `11`; gains **Gore ZoC**, **Dent Armor**, and permanent **Return Favor**. |
 | **Flesh Golems & Diviners** | Visible *Flesh Golem* racial (`0.7×` injury threshold, `+2` AP/tile move cost). **Lesser** (Reach `5`) gains *Menacing*, *Fearsome*, and 3 weapon-matching perks; **Greater** (Reach `9`) gains *Formidable Approach*, *Menacing*, *Battering Ram*, *Overwhelm*, *Stalwart*. **Fault Finder** gains *Anticipation*; **Grand Diviner** (`35` RDef) gains *Footwork*, *Savage Strength*, *Sweeping Strikes*, and weapon perks. |
+
+<p align="center">
+  [[/assets/dev-diary-15/Ijirok-ZoC.png]]<br>
+  <em>Ijirok (Trickster God) with Gore ZoC</em>
+</p>
 
 ---
 

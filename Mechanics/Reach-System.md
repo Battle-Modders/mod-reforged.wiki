@@ -2,6 +2,11 @@
 
 The **Reach** system is one of Reforged's core tactical combat overhauls. Every combatant and melee weapon has a **Reach** value representing their physical size, arm length, and weapon length. In melee combat, comparing the attacker's Reach against the defender's Reach grants **Reach Advantage** (bonus Melee Skill) or inflicts **Reach Disadvantage** (penalty to Melee Skill).
 
+<p align="center">
+  [[/assets/images/Reach-CharacterScreen.png]]<br>
+  <em>Reach displayed on the Character Screen with tooltip breakdown</em>
+</p>
+
 ---
 
 ## Base Reach Values

@@ -22,6 +22,12 @@ Every Brigand carries **Bully** (`+10%` melee damage per step of morale advantag
 - **Ranged:** **Brigand Sharpshooter** adds *Bullseye*, *Pathfinder*, and full bow/crossbow perks (`70` RAtk, `15` RDef).
 - **Leaders (`Bandit Leader` AI):** **Brigand Leader** gains *Battle Forged*, *Onslaught*, *Inspiring Presence*, 1-AP *Rally*, and full weapon perks. **Robber Baron** (`500` XP, 260–300 armor) adds *Battle Fervor*, *Decisive*, *Unstoppable*, and *Blitzkrieg* (Champions add *Hold Out*).
 
+<p align="center">
+  [[/assets/images/UnitBlock-BanditBalanced.png]] [[/assets/images/UnitBlock-BanditTough.png]]<br>
+  [[/assets/images/UnitBlock-BanditFast.png]] [[/assets/images/UnitBlock-BanditRanged.png]] [[/assets/images/UnitBlock-BanditLeader.png]]<br>
+  <em>Brigand Balanced, Tough, Fast, Ranged, and Leader progression lines</em>
+</p>
+
 ---
 
 ## Noble Houses
@@ -47,6 +53,12 @@ Reforged adds **10 new Noble House units** and reworks the vanilla roster (renam
 | **Knight** | Reworked | Heavy noble leader spawning with **1 Squire**: *Battle Forged*, *Battle Fervor*, *Exude Confidence*, **Mentor** (1 student), *Pattern Recognition*, *Shield Expert* (Champions add *Man of Steel*). |
 | **Anointed Knight** | **New** | Apex noble boss (`150` HP, `100` MAtk, `600` XP) spawning with **2 Squires**: Knight kit + *Finesse*, *Rebuke*, **Mentor (2 students)** (Champions add *Decisive*, *Exploit Opening*, *Man of Steel*). |
 | **Squire** | **New** | Knight's retinue: *Battle Forged*, *Shield Expert*, *The Rush of Battle*, **Mentor's Presence** (`+10` MAtk/MDef, `+20` Resolve, Confident every turn, guards Mentor; loses 2 morale states if Mentor dies). |
+
+<p align="center">
+  [[/assets/images/UnitBlock-NobleFrontline.png]] [[/assets/images/UnitBlock-NobleBackline.png]] [[/assets/images/UnitBlock-NobleRanged.png]]<br>
+  [[/assets/images/UnitBlock-NobleElite.png]] [[/assets/images/UnitBlock-NobleOfficer.png]] [[/assets/images/UnitBlock-NobleLeader.png]] [[/assets/images/UnitBlock-NobleSupport.png]]<br>
+  <em>Noble House Frontline, Backline, Ranged, Elite, Officer, Leader, and Support lines</em>
+</p>
 
 ---
 

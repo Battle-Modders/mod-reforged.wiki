@@ -100,9 +100,9 @@ Every recruit rolls at least `2` Armor groups by default. **Nimble**, **Poise**,
 
 | Group | T2 | T3 | T5 | T6 |
 | --- | --- | --- | --- | --- |
-| **Light Armor** | **Relentless** *(Vanilla)* | **Dodge** *(15% Init as MDef/RDef)* | — | **Nimble** *(50% HP / 25% Armor dmg reduction; weight threshold = 15% Base Fat; +1 Off. Reach Ignore vs. slower)* |
-| **Medium Armor** | **Skirmisher** *(-30% armor Init penalty; -50% Fatigue Init loss, stacks w/ Relentless)* | **Dodge** *(15% Init as MDef/RDef)* | — | **Poise** *(30% HP / 20% Armor dmg reduction; weight threshold = 30% Base Fat [min 35]; +1 Off. Reach Ignore vs. slower)* |
-| **Heavy Armor** | — | **Brawny** *(-30% armor Fat & Init penalty)* | **Bulwark** *(5% total armor durability as Resolve; doubled vs. negative checks)* | **Battle Forged** *(5% armor durability dmg reduction; up to +2 Off. Reach Ignore)* |
+| [[/assets/images/perk_groups/rf_light_armor.png]] **Light Armor** | **Relentless** *(Vanilla)* | **Dodge** *(15% Init as MDef/RDef)* | — | **Nimble** *(50% HP / 25% Armor dmg reduction; weight threshold = 15% Base Fat; +1 Off. Reach Ignore vs. slower)* |
+| [[/assets/images/perk_groups/rf_medium_armor.png]] **Medium Armor** | **Skirmisher** *(-30% armor Init penalty; -50% Fatigue Init loss, stacks w/ Relentless)* | **Dodge** *(15% Init as MDef/RDef)* | — | **Poise** *(30% HP / 20% Armor dmg reduction; weight threshold = 30% Base Fat [min 35]; +1 Off. Reach Ignore vs. slower)* |
+| [[/assets/images/perk_groups/rf_heavy_armor.png]] **Heavy Armor** | — | **Brawny** *(-30% armor Fat & Init penalty)* | **Bulwark** *(5% total armor durability as Resolve; doubled vs. negative checks)* | **Battle Forged** *(5% armor durability dmg reduction; up to +2 Off. Reach Ignore)* |
 
 ---
 
@@ -110,7 +110,7 @@ Every recruit rolls at least `2` Armor groups by default. **Nimble**, **Poise**,
 
 Every recruit rolls at least `2` Fighting Style groups by default.
 
-### Powerful Strikes
+### [[/assets/images/perk_groups/rf_power.png]] Powerful Strikes
 | Tier | Perk | Summary |
 | :---: | --- | --- |
 | T1 | **Crippling Strikes** | *(Vanilla)* `-33%` injury threshold. |
@@ -119,7 +119,7 @@ Every recruit rolls at least `2` Fighting Style groups by default.
 | T5 | **Sweeping Strikes** | Melee AoE attacks grant `+3` Reach and effectively reduce affected targets' Reach by `-3` against you until next turn. |
 | T7 | **Formidable Approach** | `+1` Reach; `+1%` extra bonus per point of Reach Advantage against enemies in your ZoC until they hit you. |
 
-### Ranged Combat
+### [[/assets/images/perk_groups/rf_ranged.png]] Ranged Combat
 | Tier | Perk | Summary |
 | :---: | --- | --- |
 | T2 | **Entrenched** | Adjacent to an unengaged melee ally: `+7` RAtk, RDef, Resolve (`+2`/turn up to `+15`). |
@@ -127,7 +127,7 @@ Every recruit rolls at least `2` Fighting Style groups by default.
 | T5 | **Nailed It** | `+25%` headshot chance at 2 tiles (`-5%`/extra tile) and halved obstructed LoS penalty at 2 tiles. |
 | T6 | **Overwhelm** | Inflicts `-10%` MAtk/RAtk on slower targets (stacks up to `7×`). |
 
-### Shield
+### [[/assets/images/perk_groups/rf_shield.png]] Shield
 | Tier | Perk | Summary |
 | :---: | --- | --- |
 | T1 | **Exploit Opening** | After an enemy misses you in melee, your next attack against them deals `+20%` damage and either gains `+10%` hit chance or ignores their shield. |
@@ -137,7 +137,7 @@ Every recruit rolls at least `2` Fighting Style groups by default.
 | T5 | **Rebuke** | `25%` (`+15%` with shield) chance to counter-attack adjacent enemies who miss you in melee for `0` AP. |
 | T6 | **Duelist** | `+35%` armor pen for 1H + shield (`≤ 4` AP 1-range attacks); shields negate target Reach Advantage when attacking. |
 
-### Swift Strikes
+### [[/assets/images/perk_groups/rf_swift.png]] Swift Strikes
 | Tier | Perk | Summary |
 | :---: | --- | --- |
 | T1 | **Fast Adaption** | *(Vanilla)* Stacking `+10%` hit chance on miss until a hit lands. |

@@ -18,6 +18,11 @@ Reforged replaces vanilla's "last-hit gets the killer bonus" system with **damag
 - Hostile enemies only drop normal player loot if the **Player + Player Animals** factions dealt at least **50%** of total damage to that enemy.
 - Player brothers **always** drop their gear on death, and weapons last equipped by the player always drop. Allied NPCs never drop loot.
 
+<p align="center">
+  [[/assets/images/Loot-Rework.png]]<br>
+  <em>Damage-based loot and XP attribution</em>
+</p>
+
 ---
 
 ## Direct Damage Limiter
@@ -51,6 +56,11 @@ Instead of vanilla's uniform random roll among eligible injuries, Reforged weigh
   - **Skeletons** are additionally immune to flesh, muscle, sinew, and burn injuries (e.g., *Cut Arm Sinew*, *Burnt Face*, *Deep Chest Cut*).
 - **Undead Fatigue Fix:** Undead with `FatigueEffectMult = 0` (such as Wiedergangers) calculate Max Fatigue from Base Properties so heavy armor never reduces their stamina below playable levels.
 
+<p align="center">
+  [[/assets/dev-diary-15/injured-undead.jpg]]<br>
+  <em>Undead receiving context-appropriate temporary injuries</em>
+</p>
+
 ---
 
 ## Shields, Armor & Tactical Rules
@@ -72,6 +82,11 @@ Instead of vanilla's uniform random roll among eligible injuries, Reforged weigh
 - **Throw Net:** Costs `5` AP (up from `4`), `MaxRange = 2` (down from `3`), and cannot target `Reach ≥ 9` or root-immune units.
 - **Fire Tile Damage:** Uses the `Burning` damage type (`15–30` HP × fire mult, `15–30` armor, `10%` direct) without vanilla's hidden extra multipliers.
 - **Defense Soft Cap & Negative Stat Math:** Melee/Ranged Defense above `50` continues to count at `0.5×` (now documented directly in tooltips). Negative stat multipliers are fixed so penalties no longer invert or divide by zero, and floating-point rounding errors (e.g., `120 × 1.05` flooring to `125`) are eliminated.
+
+<p align="center">
+  [[/assets/images/Encumbrance.png]] [[/assets/dev-diary-15/naked-effect-tooltip.jpg]] [[/assets/dev-diary-15/free-dagger-swap.jpg]]<br>
+  <em>Encumbrance, Naked penalty, and Free Dagger Swap tooltips</em>
+</p>
 
 ---
 

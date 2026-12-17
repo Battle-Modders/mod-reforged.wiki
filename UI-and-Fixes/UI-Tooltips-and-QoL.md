@@ -22,6 +22,11 @@ During a player-controlled character's turn, Reforged displays live predicted **
   - Cycle display modes (`Overlay` → `Overlay + Tooltip` → `Tooltip` → `Off`) via the new tactical topbar button or the `V` keybind.
 - **Movement-Preview Tile Tooltip:** Hovering the marked destination tile lists movement/arrival attacks, ZoC evasion fatigue, sorted hit chances (collapsing low-threat enemies at or below the configurable threshold), and interactive ground item tooltips.
 
+<p align="center">
+  [[/assets/dev-diary-15/zoc-attacks-tooltip.jpg]]<br>
+  <em>Movement-preview tooltip listing Zone of Control attacks and hit chances</em>
+</p>
+
 ---
 
 ## Nested Tooltips
@@ -53,6 +58,16 @@ Reforged integrates rich nested tooltips across combat, events, contracts, settl
   - **Ambition Tooltips:** Displays ambition icons and exact `+X Renown` rewards on the ambition selection screen.
   - **Scrollable Origin Descriptions** on the New Campaign menu.
 
+<p align="center">
+  [[/assets/images/TacticalTooltip-1.png]] [[/assets/images/TacticalTooltip-2.png]]<br>
+  <em>Expanded tactical actor tooltips showing attributes, Reach, perks, effects, and equipment</em>
+</p>
+
+<p align="center">
+  [[/assets/dev-diary-15/chance-to-hit-head.jpg]]<br>
+  <em>Enhanced skill hit-factor breakdown with headshot chance and damage multiplier</em>
+</p>
+
 ---
 
 ## Tactical Combat QoL
@@ -60,6 +75,11 @@ Reforged integrates rich nested tooltips across combat, events, contracts, settl
 - **Wait All / Wait Round (`H`):** Adds a Wait Round button on the turn sequence bar (with confirmation) that automatically waits all remaining player characters for the round. Also allows using Wait on the last actor in the turn order.
 - **Pause Tactical Combat (`Ctrl + Space`):** Pauses combat during AI turns with an on-screen `"Paused"` indicator.
 - **Confirm Skill Use (`Ctrl`):** Lets normally instant skills (such as *Shieldwall* or *Rally*) require targeting your own tile so you can preview AP/Fatigue costs before committing, or bypass confirmation when holding `Ctrl`.
+
+<p align="center">
+  [[/assets/dev-diary-15/confirm-skill-use-setting.jpg]]<br>
+  <em>Confirm Skill Use previewing AP and Fatigue costs for an instant skill</em>
+</p>
 - **Anti-Spoiler Fog-of-War:**
   - Battles against camps with hidden defenders start with silent music until an enemy is discovered, then crossfade to the enemy faction's combat track.
   - Undiscovered enemies no longer play idle sounds, and the topbar enemy counter shows `<discovered> - ??` until all enemies are revealed.

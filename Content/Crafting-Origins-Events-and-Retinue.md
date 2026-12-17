@@ -19,6 +19,11 @@ Reforged expands the campaign layer with new Taxidermist recipes, three new Orig
 - **Configurable Blueprint Visibility:** Use `Blueprints Visible When` in [[Mod Settings and Keybinds]] to display recipes `Always`, when `One Ingredient Available` *(default)*, when `All Ingredients Available`, or `Vanilla`.
 - **Recipe Hints on Items:** Hovering any item used in a Taxidermist recipe lists what it can craft.
 
+<p align="center">
+  [[/assets/dev-diary-15/craftables-list.png]] [[/assets/dev-diary-14-zombie-faction-expansion/all-craftables-tooltip.png]]<br>
+  <em>New Taxidermist recipes and craftable-into item tooltips</em>
+</p>
+
 ---
 
 ## Starting Origins
@@ -41,6 +46,11 @@ Reforged expands the campaign layer with new Taxidermist recipes, three new Orig
 ### Updated Vanilla Origins
 - **All Origins:** Starting brothers' Dynamic Perk trees are rebuilt after starting gear is equipped.
 - **Anatomists:** Supports modded Anatomist potions dynamically (adds **Potion of Serenity** from *Klagmutters* and updates Research Notes tooltips).
+
+<p align="center">
+  [[/assets/dev-diary-14-zombie-faction-expansion/banshee-potion-tooltip.png]]<br>
+  <em>Potion of Serenity (Anatomist potion from Klagmutter)</em>
+</p>
 - **Lone Wolf:** Starts with Reforged's **Greatsword** instead of the reworked *Longsword*.
 - **Peasant Militia:** All recruits gain access to the **Militia** perk group.
 - **Beast Hunters / Northern Raiders / Poachers:** All recruits receive guaranteed Tier-1 access to **Fortified Mind** (*Beast Hunters*), **Adrenaline** (*Raiders*), or **Pathfinder** (*Poachers*).
@@ -50,6 +60,11 @@ Reforged expands the campaign layer with new Taxidermist recipes, three new Orig
 ## Events & Tavern Rumors
 
 - **The Turning of the Oaths (New):** In non-Oathtaker origins, Oathtaker brothers in your company shed their current Oath and take a new random Oath every **15 days**.
+
+<p align="center">
+  [[/assets/dev-diary-15/Oathtaker-Event.png]]<br>
+  <em>The Turning of the Oaths event in regular origins</em>
+</p>
 - **Barrowkin Location Enter (New):** Custom pre-battle intro event when approaching Barrowkin Barrows, Crypts, or Fanes.
 - **Witch Hut Destroyed:** Both outcomes (Leave and Kill) now reward the **Magic Mirror** (`rf_magic_mirror`).
 - **King's Guard:** Removes *Promised Potential* on initial recruit and cleanly merges/resets the *King's Guard* dynamic perk tree on transformation.

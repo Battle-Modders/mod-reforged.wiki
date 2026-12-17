@@ -2,6 +2,11 @@
 
 Reforged replaces Battle Brothers' fixed vanilla perk tree with a modular, character-specific **Dynamic Perks** system powered by the `mod_dynamic_perks` framework. Every recruit generates a 7-tier perk tree tailored to their background, traits, starting equipment, and projected attributes.
 
+<p align="center">
+  [[/assets/images/Perk-Tree.jpg]]<br>
+  <em>Example of a dynamically generated 7-tier perk tree</em>
+</p>
+
 ---
 
 ## Perk Group Collections
@@ -75,6 +80,16 @@ Reforged uncaps character leveling beyond vanilla limits and grants **+1 bonus p
 - **Hire Screen (Tryout):** After trying out a recruit, a toggle button in the hire panel lets you inspect their **Perk Groups** (shown by default on tried-out recruits), their full **Perk Tree**, or their standard background description before hiring.
 - **Character Screen:** The Perks tab includes a toggle button to switch between the character's **Perk Tree** and their **Perk Groups** breakdown.
 - **Background Attribute Tooltips:** Hovering a recruit's background or attributes shows base attribute roll ranges and projected Level-11 attribute ranges (configurable in [[Mod Settings and Keybinds]]).
+
+<p align="center">
+  [[/assets/images/Perk-Tryout-1.png]] [[/assets/images/Perk-Tryout-2.png]]<br>
+  <em>Inspecting a recruit's Perk Groups and Perk Tree on the Hire screen after tryout</em>
+</p>
+
+<p align="center">
+  [[/assets/images/Perk-Group-Tooltip.png]]<br>
+  <em>Nested Perk Group tooltip showing tiers and perks</em>
+</p>
 
 ---
 
