@@ -1,10 +1,10 @@
 # Factions: Undead and Barrowkin
 
-Reforged introduces a brand-new northern undead faction—the **Barrowkin (Draugr)**—and massively expands both the **Ancient Dead** and **Zombies / Spectral / Vampires** rosters.
+Reforged introduces a brand-new northern undead faction—the **Barrowkin**—and massively expands both the **Ancient Dead** and **Zombies / Spectral / Vampires** rosters.
 
 ---
 
-## New Faction: Barrowkin (Draugr)
+## New Faction: Barrowkin
 
 Found in **Barrows**, **Crypts**, and mountain **Fanes** in the far north (see [[Dynamic Spawns and World Scaling]]), the Barrowkin are ancient northern undead driven by chilling auras and morale warfare.
 
@@ -27,8 +27,8 @@ Found in **Barrows**, **Crypts**, and mountain **Fanes** in the far north (see [
 | --- | --- | --- |
 | **Barrowkin Thrall** *(+ Bodyguard)* | Light frontline | 1H Axes/Cleavers, light shields; tier-3 weapon perks. Bodyguards always carry shields. |
 | **Barrowkin Drengr** *(+ Bodyguard)* | Medium frontline / 2H shock | *Battle Forged*, *Vanquisher*, tier-4 weapon perks, plus *Shield Expert + Rebuke* / *Duelist* / *Formidable Approach* by loadout. Uses 1H weapons or 2H Voulges/Battle Axes. |
-| **Barrowkin Huskarl** *(+ Bodyguard)* | Heavy frontline | **Unnerving Presence** (adjacent enemies ending turn face a `-10` Resolve morale check), *Battle Forged*, *Vanquisher*, full weapon perks. Uses Draugr Swords, Battle Axes, or Greataxes. |
-| **Barrowkin Hero** *(Champion-eligible)* | Elite 2H boss | **Unnerving Presence**, *Battle Forged*, *Death Dealer*, *Formidable Approach*, *Vanquisher*, full weapon perks. Wields Draugr Greataxes (Champions roll Named Draugr Bardiche or Greatsword). |
+| **Barrowkin Huskarl** *(+ Bodyguard)* | Heavy frontline | **Unnerving Presence** (adjacent enemies ending turn face a `-10` Resolve morale check), *Battle Forged*, *Vanquisher*, full weapon perks. Uses Ancestral Swords, Barrowkin Battle Axes, or Barrowkin Greataxes. |
+| **Barrowkin Hero** *(Champion-eligible)* | Elite 2H boss | **Unnerving Presence**, *Battle Forged*, *Death Dealer*, *Formidable Approach*, *Vanquisher*, full weapon perks. Wields Barrowkin Greataxes (Champions roll Named Barrowkin Bardiche or Named Barrowkin Greatsword). |
 | **Barrow Seer** | Backline summoner & hexer | **Ancestral Summons** (raises a Thrall/Drengr/Huskarl from an unspent Barrow map object; 1 use per barrow), **Barrow Chant** (global aura: living enemies cannot become Confident and deal `-15%` damage per morale state below Confident; on Seer's death, each Barrowkin has a `50%` chance to gain **Restless**: `+10%` MAtk, `+50%` Init, *Overwhelm*), **Unnerving Presence**, *Vigilant*; never flees. |
 
 <p align="center">
@@ -90,14 +90,14 @@ Commanders wear a distinctive Ancient Cape, use the formation-anchoring `Skeleto
 
 ### Spectral & Vampires
 - **Geist & Ghost Knight:** Visible *Ghost* racial (`+10` MDef/RDef per tile distance, standard spectral immunities), unaffected by Reach; Geists have a `20%` chance to drop **Geist Tear** (crafting ingredient).
-- **Klagmutter (Banshee) *(New, Champion-eligible)*:** Spectral elite dropping *Geist Tear* (`3` as Champion). Casts **Wail** (6-tile AoE mental check at `-5` Resolve per tile closer; failing inflicts **Grieving Malaise**: `0.5×` Init, `1.2×` Fatigue built) and is protected by **Whimpering Veil** (melee attackers must pass morale checks per state below Confident, plus 1 extra if afflicted by *Grieving Malaise*, or deal `0` damage). Champions gain *Nine Lives* and *Menacing*.
+- **Klagmutter *(New, Champion-eligible)*:** Spectral elite dropping *Geist Tear* (`3` as Champion). Casts **Wail** (6-tile AoE mental check at `-5` Resolve per tile closer; failing inflicts **Grieving Malaise**: `0.5×` Init, `1.2×` Fatigue built) and is protected by **Whimpering Veil** (melee attackers must pass morale checks per state below Confident, plus 1 extra if afflicted by *Grieving Malaise*, or deal `0` damage). Champions gain *Nine Lives* and *Menacing*.
 - **Höllenhund *(New)*:** Fast (`12` AP) spectral skeletal hound (`Medium Beast` Reach) carrying both **Ghost** and **Skeleton** racials; drops *Hollenhund Bones*. Uses **Ethereal Bite** (ignores all armor and inflicts **Grave Chill**: `-15%` MAtk/RAtk/MDef/RDef and `+1` move AP/tile per remaining turn) and **Ethereal Shroud** (living melee attackers dealing HP damage suffer **Numbness**: `0.75×` damage dealt; *Fireblood Tonic* grants immunity).
 - **Necrosavants:** Gain **Vampire Bite** (unarmed/disarmed bite), *Head Hunter*, *Sanguinary* (restore 3 AP on cutting cleaver fatalities), weapon perks, and `20%` Signet Ring drop chance.
 - **Necrosavant Lord *(New, Champion-eligible)*:** Heavy armored vampire boss wielding a **Great Khopesh** with `3`-AP *Darkflight*, *Terrifying Visage* (HP hits trigger mental morale check → *Horrified*), *Sanguinary*, *Unstoppable*, *Nine Lives*, *Hold Out*, *Head Hunter*, and **Sanguine Curse** (range 7: drains `10` HP/turn to the Lord, `-20%` Max Fatigue, `-3` Fatigue Recovery for 2 turns).
 
 <p align="center">
   [[/assets/dev-diary-14-zombie-faction-expansion/banshee-hollenhund-showcase.png]]<br>
-  <em>Klagmutter (Banshee) and Höllenhund showcase</em>
+  <em>Klagmutter and Höllenhund showcase</em>
 </p>
 
 <p align="center">

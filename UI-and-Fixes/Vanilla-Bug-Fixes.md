@@ -56,7 +56,7 @@ In addition to new features and balance changes, Reforged fixes numerous bugs an
 
 ## Visuals
 
-- **Zombie Hair & Beard Corpse Layering:** Fixes vanilla zombie hair and beard brushes spawning behind the head on corpses and decapitated heads (via corrected layer ordering on Barrowkin/Draugr corpse brushes).
+- **Zombie Hair & Beard Corpse Layering:** Fixes vanilla zombie hair and beard brushes spawning behind the head on corpses and decapitated heads (via corrected layer ordering on Barrowkin corpse brushes).
 
 ---
 

@@ -13,7 +13,7 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 | [[/assets/images/items/weapons/rf_battle_axe_01.png]] | **Battle Axe** | Axe (2H) | 5 | 50–70 (125% / 35%) | Chop, Split Man (`-1` AP), Split Shield (`26` shield dmg). |
 | [[/assets/images/items/weapons/rf_estoc_01.png]] | **Estoc** | Sword / Fencing (2H) | 5 | 55–70 (30% / 60%) | Sword Thrust, Lunge, Riposte (`-25%` head chance). |
 | [[/assets/images/items/weapons/rf_great_khopesh_01.png]] | **Great Khopesh** | Cleaver (2H) | 6 | 85–100 (125% / 30%) | Wielded by *Necrosavant Lords*; Great Cleave (2 Bleed), Cleaving Split, Cleaving Swing, Split Shield. |
-| — | **Greatsword** | Sword (2H) | 6 | 65–85 (100% / 25%) | Standard 2H sword (distinct from reworked *Zweihander*): discounted Overhead Strike, Split, Swing, Split Shield. |
+| [[/assets/images/items/weapons/sword_two_hand_01.png]] | **Greatsword** | Sword (2H) | 6 | 65–85 (100% / 25%) | Standard 2H sword (distinct from reworked *Zweihander*): discounted Overhead Strike, Split, Swing, Split Shield. |
 | [[/assets/images/items/weapons/rf_halberd_01.png]] | **Halberd** | Polearm / Axe / Hammer (2H) | 7 | 60–80 (140% / 30%) | Range 1–2; Halberd Impale, Sunder (Cutting+Blunt), Demolish Armor. |
 | [[/assets/images/items/weapons/rf_kriegsmesser_01.png]] | **Kriegsmesser** | Cleaver / Sword (2H) | 5 | 60–80 (90% / 25%) | Hybrid Cleaver/Sword: Cleave, Decapitate, Riposte. |
 | [[/assets/images/items/weapons/rf_poleaxe_01.png]] | **Poleaxe** | Axe (2H) | 6 | 75–100 (130% / 30%) | Range 1–2; Hew (`-1` Reach), Strike, Impale. |
@@ -75,8 +75,8 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 - *Endgame Heavy (`290–360` Dur):* Half-Closed Sallet with Mail/Bevor, Visored / Snubnose / Hounskull Bascinets with Mail, Great Helm (`360` Dur).
 
 <p align="center">
-  [[/assets/images/items/helmets/inventory_rf_scale_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_skull_cap_01.png]] [[/assets/images/items/helmets/inventory_rf_sallet_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_half_closed_sallet_01.png]] [[/assets/images/items/helmets/inventory_rf_conical_billed_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_closed_bascinet_01.png]] [[/assets/images/items/helmets/inventory_rf_visored_bascinet_01.png]] [[/assets/images/items/helmets/inventory_rf_hounskull_bascinet_with_mail_01.png]] [[/assets/images/items/helmets/inventory_rf_great_helm_01.png]]<br>
-  <em>Selection of Reforged helmets from Scale and Skull Caps to Bascinets and Great Helms</em>
+  [[/assets/images/items/helmets/inventory_helmet_82.png]] [[/assets/images/items/helmets/inventory_rf_scale_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_skull_cap_01.png]] [[/assets/images/items/helmets/inventory_rf_sallet_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_half_closed_sallet_01.png]] [[/assets/images/items/helmets/inventory_rf_conical_billed_helmet_01.png]] [[/assets/images/items/helmets/inventory_rf_closed_bascinet_01.png]] [[/assets/images/items/helmets/inventory_rf_visored_bascinet_01.png]] [[/assets/images/items/helmets/inventory_rf_hounskull_bascinet_with_mail_01.png]] [[/assets/images/items/helmets/inventory_rf_great_helm_01.png]]<br>
+  <em>Selection of Reforged helmets from Duelist's Helmet, Scale, and Skull Caps to Bascinets and Great Helms</em>
 </p>
 
 - **Barrowkin Gear:** 17 body armors and 14 helmets (non-lootable enemy equipment), plus the lootable **Barrowkin Round Shield**.
@@ -87,7 +87,7 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 | :---: | --- | --- | --- |
 | [[/assets/images/items/shields/inventory_shield_rf_draugr_round_01.png]] | **Barrowkin Round Shield** | Shield | `+18` MDef / `+18` RDef, `48` Dur, `-15` Fat, `ReachIgnore 2`. Lootable from Barrowkin. |
 | [[/assets/images/items/armor_upgrades/inventory_rf_heraldic_cape_upgrade_01.png]] | **Heraldic Cape** | Armor Attachment | `+5` Durability, `+5` Resolve, `+1` Max Fatigue. Found on *Herald's Bodyguards*. |
-| — | **Necrosavant Lord Chestpiece / Crown** | Armor / Helmet | `70` Dur (`-5` Fat body / `-1` Fat, `0` Vision helm). Worn by *Necrosavant Lords*. |
+| [[/assets/images/items/armors/bust_rf_vampire_lord_armor_01.png]] [[/assets/images/items/helmets/bust_rf_vampire_lord_helmet_01.png]] | **Necrosavant Lord Chestpiece / Crown** | Armor / Helmet | `70` Dur (`-5` Fat body / `-1` Fat, `0` Vision helm). Worn by *Necrosavant Lords*. |
 | [[/assets/images/items/consumables/rf_dodge_potion.png]] | **Phantom Draught** | Potion (1 battle) | `+5` MDef, `+10` RDef for next battle. Alchemists & Crafting. |
 | [[/assets/images/items/consumables/rf_warmth_potion_item.png]] | **Fireblood Tonic** | Potion (1 battle) | `+1` AP for next battle; immunity to *Chilled* and *Numbness* (counters Barrowkin/Höllenhund cold). Alchemists & Crafting. |
 | [[/assets/images/items/consumables/rf_grave_chill_bomb_01.png]] | **Gravedust Pot** | Throwing Tool | Range 1–3 (`5` AP, `20` Fat): inflicts **Grave Chill** (`-15%` MAtk/RAtk/MDef/RDef and `+1` move AP/tile per remaining turn, 2 turns; `33%` splash to adjacent tiles). Alchemists & Crafting. |
@@ -109,7 +109,7 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 
 - **Shield Overhaul:**
   - Massively boosted shield durabilities across the board (e.g., Wooden `24 → 100`, Heater `32 → 150`, Kite `48 → 200`, Sipar `60 → 300`, Orc Light `16 → 80`, Orc Heavy `250 → 300`, Ancient shields doubled).
-  - **Defensive `ReachIgnore`:** `1` (Bucklers), `2` (standard/light/wooden/orc/goblin/draugr shields), `3` (Heater, Kite, Sipar, Coffin, Tower, Gilder's Embrace, Kraken, Lindwurm, Schrat & named variants).
+  - **Defensive `ReachIgnore`:** `1` (Bucklers), `2` (standard/light/wooden/orc/goblin/Barrowkin shields), `3` (Heater, Kite, Sipar, Coffin, Tower, Gilder's Embrace, Kraken, Lindwurm, Schrat & named variants).
   - **Dynamic Fatigue Decay:** Outside *Shieldwall*, shield defenses scale down with Fatigue to `50%` at max Fatigue (`75%` with *Shield Expert*).
   - **Craftable Beast Shields:** *Kraken Shield* (`220` Dur, `-10` Resolve to adjacent enemies on morale checks); *Lindwurm Shield* (`200` Dur, `-8` Fat); *Schrat Shield* (`150` Dur, spawns a Schrat Sapling when hit in melee at `≥ 125` Dur for `50` durability).
 - **Throwing Net:** Range `3 → 2`, cost `4 → 5` AP; cannot target root-immune or `Reach ≥ 9` units.

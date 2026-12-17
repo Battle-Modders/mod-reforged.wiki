@@ -43,7 +43,7 @@ In addition, **11 custom AI agents** (`Bandit Fast`, `Bandit Tough`, `Bandit Lea
 
 ## Faction Guides
 
-- [[Factions Undead and Barrowkin]] — Barrowkin (Draugr), Ancient Dead, Zombies, Wiederganger Orcs, Spectral & Vampires.
+- [[Factions Undead and Barrowkin]] — Barrowkin, Ancient Dead, Zombies, Wiederganger Orcs, Spectral & Vampires.
 - [[Factions Human and Civilized]] — Brigands/Bandits, Noble Houses, Barbarians, Southern City-States, Nomads & Independents.
 - [[Factions Greenskins and Beasts]] — Orcs, Goblins, Beasts & Legendary Monsters.
 

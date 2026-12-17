@@ -8,7 +8,7 @@ Reforged replaces Battle Brothers' static vanilla party spawn templates with a p
 
 Instead of picking from a fixed list of pre-authored party compositions, Reforged composes enemy parties hierarchically at spawn time from **Parties → Sub-Parties / Unit Blocks → Units** across all major factions:
 
-- **Covered Faction Groups:** Bandits, Barbarians, Beasts, Barrowkin (Draugr), Goblins, Greenskins (mixed), Humans (Civilians/Mercenaries/Militia/Caravans), Noble Houses, Nomads, Orcs, Southern City-States, Undead (Ancient Dead & Vampires), Undead Scourge, and Zombies (including Wiederganger Orcs).
+- **Covered Faction Groups:** Bandits, Barbarians, Beasts, Barrowkin, Goblins, Greenskins (mixed), Humans (Civilians/Mercenaries/Militia/Caravans), Noble Houses, Nomads, Orcs, Southern City-States, Undead (Ancient Dead & Vampires), Undead Scourge, and Zombies (including Wiederganger Orcs).
 - **Resource-Driven Scaling:** Party composition ratios, exclusion chances, and unit upgrade chances interpolate continuously with the party's starting resources (using `lerpClamp`). Early-game parties skew toward lower-tier troops with high boss/ranged exclusion chances, while high-resource parties smoothly transition into elite compositions.
 - **Tier Windows & Upgrades:** Many frontline and backline unit blocks enforce a sliding **Tier Width** (commonly `2`), ensuring only adjacent unit tiers appear together while upgrade rolls promote lower-tier spawns into higher-tier variants as party size and resources grow.
 - **Resource Thresholds & Caps:** Elite units and leaders enforce `StartingResourceMin`, `HardMin`/`HardMax`, and context filters. For example:
@@ -42,7 +42,7 @@ Reforged introduces two new camp-building faction actions and four new world loc
   <em>Bandit Fort world map location</em>
 </p>
 
-### Barrowkin (Draugr) Locations
+### Barrowkin Locations
 The new **Barrowkin** faction spawns `5` camps in the far north (`Y ≥ 0.8`) at campaign start, plus `+3` additional camps during the **Undead Scourge** crisis (once crisis strength reaches `20+`). At least one **Fane** is always maintained on the map. All Barrowkin camps use the custom Barrows tactical map with walls, force line battles, hide their defenders on the world map, and trigger a custom entry event.
 
 | Location | Resources | Placement | Crowns & Treasures | Guaranteed Named Item |
