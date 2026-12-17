@@ -2,6 +2,18 @@
 
 _<h4 align="center">“Born from the fiery womb of the furnace.”</h4>_
 
+## Wiki Navigation
+
+| Category | Pages |
+| --- | --- |
+| **Getting Started** | [[Installation Guide]], [[Mod Compatibility and Recommendations]] |
+| **Core Mechanics** | [[Reach System]], [[Dynamic Perks System]], [[Combat and Gameplay Mechanics]], [[Dynamic Spawns and World Scaling]] |
+| **Perks & Characters** | [[Perks Overview and Vanilla Changes]], [[Perk Groups Weapon Armor and Style]], [[Perk Groups Background Shared and Special]], [[Backgrounds and Traits]] |
+| **Factions & Enemies** | [[Enemies Overview]], [[Factions Undead and Barrowkin]], [[Factions Human and Civilized]], [[Factions Greenskins and Beasts]] |
+| **Equipment & Campaign** | [[Equipment and Items]], [[Crafting Origins Events and Retinue]] |
+| **UI, QoL & Fixes** | [[UI Tooltips and QoL]], [[Mod Settings and Keybinds]], [[Vanilla Bug Fixes]] |
+| **Dev & Reference** | [[Dev Diaries]], [[Standard Operating Procedures (SOPs)]], [[Wiki Maintenance]] |
+
 ## Vision:
 We have a grand vision and are lucky to have a team that is both dedicated and qualified to make it a reality. Planned features of Reforged include:
 
