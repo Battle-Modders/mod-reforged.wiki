@@ -11,16 +11,16 @@ Reforged integrates **Orcs**, **Goblins**, **Beasts**, and **Legendary Monsters*
 - **Base Reach:** `3` for Orc Young, Berserkers, and Warriors; `4` for Orc Warlords.
 - **Resurrectable Corpses:** All Orcs now leave resurrectable corpses (unless killed via Decapitation or Smashed) that Necromancers can raise as **Wiederganger Orcs** (see [[Factions Undead and Barrowkin]]).
 - **New Weapon — Skull Crusher:** Heavy 2H Orc Mace (`85–115` dmg, `1.35×` armor dmg, `50%` direct); `20%` spawn chance on Orc Berserkers and `25%` on 2H Orc Warlords.
-
-<p align="center">
-  [[/assets/dev-diary-14-zombie-faction-expansion/orc_2h_mace_on_berserker.png]]<br>
-  <em>Orc Berserker wielding the Skull Crusher</em>
-</p>
 - **Unit Changes:**
   - **Orc Young:** Gains *Menacing* and 3 weapon perks (Goblin Falchion removed from pool).
   - **Orc Berserker:** Gains *Menacing*, *Vigorous Assault*, *Survival Instinct*, and 4 weapon perks.
   - **Orc Warrior:** Gains *Menacing* and 3 weapon perks (Champions add *Fearsome*).
   - **Orc Warlord:** `300` HP, `125` Init, `700` XP, `1.35×` damage, Reach `4`, *Menacing*, and full weapon perks (Champions add *Unstoppable*).
+
+<p align="center">
+  [[/assets/dev-diary-14-zombie-faction-expansion/orc_2h_mace_on_berserker.png]]<br>
+  <em>Orc Berserker wielding the Skull Crusher</em>
+</p>
 
 ### Goblins
 - **Goblin Baseline:** Base Reach `1`; all Goblins start with **Footwork** (perk) and **Strength in Numbers** (`+2` MAtk/RAtk/MDef/RDef & `+5` Resolve per adjacent ally), and no longer start with *Anticipation*.

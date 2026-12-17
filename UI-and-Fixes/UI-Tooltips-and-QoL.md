@@ -75,16 +75,16 @@ Reforged integrates rich nested tooltips across combat, events, contracts, settl
 - **Wait All / Wait Round (`H`):** Adds a Wait Round button on the turn sequence bar (with confirmation) that automatically waits all remaining player characters for the round. Also allows using Wait on the last actor in the turn order.
 - **Pause Tactical Combat (`Ctrl + Space`):** Pauses combat during AI turns with an on-screen `"Paused"` indicator.
 - **Confirm Skill Use (`Ctrl`):** Lets normally instant skills (such as *Shieldwall* or *Rally*) require targeting your own tile so you can preview AP/Fatigue costs before committing, or bypass confirmation when holding `Ctrl`.
-
-<p align="center">
-  [[/assets/dev-diary-15/confirm-skill-use-setting.jpg]]<br>
-  <em>Confirm Skill Use previewing AP and Fatigue costs for an instant skill</em>
-</p>
 - **Anti-Spoiler Fog-of-War:**
   - Battles against camps with hidden defenders start with silent music until an enemy is discovered, then crossfade to the enemy faction's combat track.
   - Undiscovered enemies no longer play idle sounds, and the topbar enemy counter shows `<discovered> - ??` until all enemies are revealed.
   - Tactical map generation uses deterministic combat seeds per party/location so reloading produces the same map layout.
 - **Flee → Win Button:** Swaps the topbar retreat button icon to a "Win" icon once enemies are routed.
+
+<p align="center">
+  [[/assets/dev-diary-15/confirm-skill-use-setting.jpg]]<br>
+  <em>Confirm Skill Use previewing AP and Fatigue costs for an instant skill</em>
+</p>
 
 ---
 

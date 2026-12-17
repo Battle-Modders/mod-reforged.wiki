@@ -8,11 +8,11 @@ Reforged expands the campaign layer with new Taxidermist recipes, three new Orig
 
 ### New Taxidermist Blueprints
 
-| Crafted Item | Yield | Cost | Ingredients |
-| --- | :---: | :---: | --- |
-| **Phantom Draught** | ×1 | 250 crowns | 1× *Geist Tear*, 1× *Hollenhund Bones* |
-| **Fireblood Tonic** | ×1 | 250 crowns | 1× *Sulfurous Rocks*, 1× *Serpent Skin*, 1× *Hollenhund Bones* |
-| **Gravedust Pot** | **×2** | 50 crowns | 1× *Hollenhund Bones*, 1× *Petrified Scream*, 1× *Glistening Scales* |
+| Icon | Crafted Item | Yield | Cost | Ingredients |
+| :---: | --- | :---: | :---: | --- |
+| [[/assets/images/items/consumables/rf_dodge_potion.png]] | **Phantom Draught** | ×1 | 250 crowns | 1× *Geist Tear*, 1× *Hollenhund Bones* |
+| [[/assets/images/items/consumables/rf_warmth_potion_item.png]] | **Fireblood Tonic** | ×1 | 250 crowns | 1× *Sulfurous Rocks*, 1× *Serpent Skin*, 1× *Hollenhund Bones* |
+| [[/assets/images/items/consumables/rf_grave_chill_bomb_01.png]] | **Gravedust Pot** | **×2** | 50 crowns | 1× *Hollenhund Bones*, 1× *Petrified Scream*, 1× *Glistening Scales* |
 
 ### Vanilla Crafting Changes
 - **Double Bomb & Flask Yields:** **Acid Flask**, **Daze Bomb**, **Fire Bomb**, and **Smoke Bomb** recipes now craft **×2** items per craft.
@@ -46,30 +46,30 @@ Reforged expands the campaign layer with new Taxidermist recipes, three new Orig
 ### Updated Vanilla Origins
 - **All Origins:** Starting brothers' Dynamic Perk trees are rebuilt after starting gear is equipped.
 - **Anatomists:** Supports modded Anatomist potions dynamically (adds **Potion of Serenity** from *Klagmutters* and updates Research Notes tooltips).
+- **Lone Wolf:** Starts with Reforged's **Greatsword** instead of the reworked *Longsword*.
+- **Peasant Militia:** All recruits gain access to the **Militia** perk group.
+- **Beast Hunters / Northern Raiders / Poachers:** All recruits receive guaranteed Tier-1 access to **Fortified Mind** (*Beast Hunters*), **Adrenaline** (*Raiders*), or **Pathfinder** (*Poachers*).
 
 <p align="center">
   [[/assets/dev-diary-14-zombie-faction-expansion/banshee-potion-tooltip.png]]<br>
   <em>Potion of Serenity (Anatomist potion from Klagmutter)</em>
 </p>
-- **Lone Wolf:** Starts with Reforged's **Greatsword** instead of the reworked *Longsword*.
-- **Peasant Militia:** All recruits gain access to the **Militia** perk group.
-- **Beast Hunters / Northern Raiders / Poachers:** All recruits receive guaranteed Tier-1 access to **Fortified Mind** (*Beast Hunters*), **Adrenaline** (*Raiders*), or **Pathfinder** (*Poachers*).
 
 ---
 
 ## Events & Tavern Rumors
 
 - **The Turning of the Oaths (New):** In non-Oathtaker origins, Oathtaker brothers in your company shed their current Oath and take a new random Oath every **15 days**.
-
-<p align="center">
-  [[/assets/dev-diary-15/Oathtaker-Event.png]]<br>
-  <em>The Turning of the Oaths event in regular origins</em>
-</p>
 - **Barrowkin Location Enter (New):** Custom pre-battle intro event when approaching Barrowkin Barrows, Crypts, or Fanes.
 - **Witch Hut Destroyed:** Both outcomes (Leave and Kill) now reward the **Magic Mirror** (`rf_magic_mirror`).
 - **King's Guard:** Removes *Promised Potential* on initial recruit and cleanly merges/resets the *King's Guard* dynamic perk tree on transformation.
 - **Avatar Protection:** Departure/harmful events (*Bastard Assassin*, *Wild Dog Sounds*, *Disowned Noble Welcomed Back*, *Killer vs Others*, *Lawmen After Criminal*, *Sellsword Gets Better Deal*) can no longer target a player Avatar.
 - **Legendary Location Tavern Rumors:** During the first 3 rumors at a tavern, there is a **1-in-7** chance (**1-in-5** with *Bounty Hunter*) to hear a rumor about an undiscovered Legendary Location—either accurate direction/distance/terrain without its name (50%), or its name with potentially inaccurate direction/distance/terrain clues (50%).
+
+<p align="center">
+  [[/assets/dev-diary-15/Oathtaker-Event.png]]<br>
+  <em>The Turning of the Oaths event in regular origins</em>
+</p>
 
 ---
 

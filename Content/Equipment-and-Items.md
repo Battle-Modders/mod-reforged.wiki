@@ -101,12 +101,6 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 
 - **Zweihander vs. Longsword:** Vanilla *Greatsword* is renamed **Zweihander** (Reach `7`, `-14` Fat). Vanilla *Longsword* is reworked into a nimble, armor-piercing 2H sword (Reach `5`, `65–75` dmg, `30%` Direct, `-10` Fat; *Slash*, discounted *Overhead Strike*, *Riposte*).
 - **Slings (`Staff Sling` & `Nomad Sling`):** Dual-typed `Sling | Throwing`. While a sling is equipped (and unengaged), bagged throwing flasks/bombs (*Acid Flask*, *Daze/Fire/Smoke Bomb*, *Holy Water*) gain **Sling** skills (`5` AP, `25` Fat, range `2–6`).
-
-<p align="center">
-  [[/assets/images/Sling-Pot.png]]<br>
-  <em>Slinging alchemical flasks and bombs at extended range</em>
-</p>
-
 - **Shield Overhaul:**
   - Massively boosted shield durabilities across the board (e.g., Wooden `24 → 100`, Heater `32 → 150`, Kite `48 → 200`, Sipar `60 → 300`, Orc Light `16 → 80`, Orc Heavy `250 → 300`, Ancient shields doubled).
   - **Defensive `ReachIgnore`:** `1` (Bucklers), `2` (standard/light/wooden/orc/goblin/Barrowkin shields), `3` (Heater, Kite, Sipar, Coffin, Tower, Gilder's Embrace, Kraken, Lindwurm, Schrat & named variants).
@@ -117,6 +111,11 @@ Reforged adds **31 new weapons** (including 11 named weapons), **59 new armors a
 - **Player Weapons Always Drop:** Any weapon last equipped by the player faction always drops on death.
 - **Other Adjustments:** 2H Flails buffed (*2H Flail* `60–95`, *Orc Berserker Chain* `60–110`), Ancient Dead armors buffed in durability, alchemical bomb/flask prices lowered ~30%, and unleashed Wardogs/Warhounds/Wolves cost `-3` Max Fatigue only while un-unleashed.
 - **Shop & Attached Location Distribution:** Northern **Weaponsmiths** sell the 11 regular human weapons (expanded by *Ore Smelters* and *Surface Iron Veins*); **Armorsmiths** sell mid-tier brigandines/sallets and gain endgame plate/bascinets via **Blast Furnaces**; **Alchemists** sell *Phantom Draught*, *Fireblood Tonic*, and *Gravedust Pot*; **Fletchers** / **Hunter's Cabins** / **Trappers** stock extra *Throwing Nets*; **Marketplaces** stock *Warhounds* in the far north (`Y > 70%`).
+
+<p align="center">
+  [[/assets/images/Sling-Pot.png]]<br>
+  <em>Slinging alchemical flasks and bombs at extended range</em>
+</p>
 
 ---
 
